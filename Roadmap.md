@@ -98,5 +98,8 @@ The following feature areas include planned enhancements relative to collections
 * Tiered access to digital content for specific IP ranges/Reading Room access
 * Ability to restrict access for specific durations*
 ## Digital Asset & Digital Collection Management
-* Support for self-service batch operations on digital assets*
+* Support for self-service batch operations on digital assets*  
 
+***
+
+\* _Samvera roadmap or external service partner dependency_
