@@ -16,7 +16,7 @@ _Curate is the workbench for digital curators to ingest, manage, analyze, preser
 ## Metadata Management
 * Support for Emory Core Metadata and DLP Metadata Application Profile
 * Create and edit descriptive, rights, administrative and preservation workflows metadata
-* Integrate authorities data and controlled vocabularies from Emory Shared Data, Library of Congress, Rightsstatement.org, and other sources
+* Integrate authorities data and controlled vocabularies from Library of Congress, Rightsstatement.org, and other sources
 * Automatically generated technical/file characterization metadata
 * Automatically generated preservation events metadata
 ## Rights Management
