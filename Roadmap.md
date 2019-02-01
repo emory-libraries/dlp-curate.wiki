@@ -94,7 +94,7 @@ The following feature areas include planned enhancements relative to collections
 * Support for batch imports and batch edits*
 ## Rights Management
 * Ability to monitor and report on embargo expirations
-* Access Controls and Embargoes
+## Access Controls and Embargoes
 * Tiered access to digital content for specific IP ranges/Reading Room access
 * Ability to restrict access for specific durations*
 ## Digital Asset & Digital Collection Management
