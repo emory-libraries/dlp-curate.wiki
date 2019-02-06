@@ -7,7 +7,7 @@ _Curate is the workbench for digital curators to ingest, manage, analyze, preser
 * Migration/import tools for selected DAMS and Digitized Books material
 ## Flexible File Format Support
 * Ability to ingest and preserve wide range of file types
-* Support for large files
+* Support for large files (over 2 GB)
 ## Complex Digital Object Support
 * Ability to ingest and manage multi-part objects
 * Ability to manage nested objects and parent/child relationships
@@ -38,7 +38,6 @@ _Curate is the workbench for digital curators to ingest, manage, analyze, preser
   * Virus scanning and quarantine
   * Automated generation of preservation event audits metadata
 * Support for manual preservation workflow sequences and associated metadata
-* Digital object-level versioning support
 * Preservation-quality storage (minimum 2-copy replication)
 ## Content Dissemination/Export
 * Generation of IIIF manifest to support standards-based content sharing and viewing 
@@ -83,7 +82,7 @@ The following feature areas include planned enhancements relative to collections
 * 3-copy, geographically diverse storage and replication*
 * Normalization for selected workflows and file formats
 * Enhanced preservation monitoring reports
-* OCFL support
+* Digital object-level versioning support (OCFL)
 ## Reporting and Analytics 
 * Expanded self-service reports for Library staff users, including enhanced Collection-level reporting and usage analytics*
 * Export report data in PDF or CSV*
