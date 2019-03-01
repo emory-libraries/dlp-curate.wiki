@@ -11,5 +11,5 @@
 * Integrate CI tools
 * Ansible scripts
 * Shibboleth integration
-* Established Administrator permissions group
+* Administrator permissions group for Hyrax
 
