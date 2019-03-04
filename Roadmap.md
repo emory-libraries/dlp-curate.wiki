@@ -62,9 +62,9 @@ _Curate is the workbench for digital curators to ingest, manage, analyze, preser
 ## Reporting and Analytics
 * Google analytics integration
 * Library Staff dashboard reporting, including: 
-    * Individual collections: number of objects and total file size, 
-    * Individual objects: number of pageviews
-    * Individual files: number of downloads and pageviews
+    * Individual collections: number of objects and total file size 
+    * Individual objects: number of pageviews*
+    * Individual files: number of downloads and pageviews*
 * Administrator-level reporting, including user activity, date-range selections, repository-wide statistics (total objects/collections/files; most common file types; growth in past 90 days) 
 ## Data and Security Compliance
 * Compliance with Emory LITS Architecture and Security requirements
