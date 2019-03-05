@@ -7,7 +7,7 @@ _Curate is the workbench for digital curators to ingest, manage, analyze, preser
 * Migration/import tools for selected DAMS and Digitized Books material
 ## Flexible File Format Support
 * Ability to ingest and preserve wide range of file types
-* Support for large files (over 2 GB)
+* Support for large files
 ## Complex Digital Object Support
 * Ability to ingest and manage multi-part objects
 * Ability to manage nested objects and parent/child relationships
