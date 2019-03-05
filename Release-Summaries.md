@@ -3,8 +3,8 @@
 * Provisioned servers and domain names
 * Configured RDS
 * Installed SOLR
-* Installed Fedora 4.x 
-* Installed Canteloupe server
+* Installed Fedora 4.7.x 
+* Installed Cantaloupe image server
 * Installed Hyrax 3.x and dependencies
 * Installed background workers
 * Capistrano deployment
