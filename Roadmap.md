@@ -37,7 +37,7 @@ _Curate is the workbench for digital curators to ingest, manage, analyze, preser
   * File format identification and validation
   * Virus scanning and quarantine
   * Automated generation of preservation event audits metadata
-* Support for manual preservation workflow sequences and associated metadata
+* Support for manual preservation workflow sequences and associated metadata (Accessioning, Ingest, Decommissioning, Deletion)
 * Preservation-quality storage meeting Emory DLP criteria (minimum of 2 copies)
 ## Content Dissemination/Export
 * Generation of IIIF manifest to support standards-based content sharing and viewing 
@@ -84,6 +84,7 @@ The following feature areas include planned enhancements relative to collections
 * Normalization for selected workflows and file formats
 * Enhanced preservation monitoring reports
 * Digital object-level versioning support (OCFL)
+* Support for additional manual workflows (Versioning, Dissemination)
 ## Reporting and Analytics 
 * Expanded self-service reports for Library staff users, including enhanced Collection-level reporting and usage analytics*
 * Export report data in PDF or CSV*
