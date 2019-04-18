@@ -1,7 +1,8 @@
 # 0.2 - Models and Metadata (April 2019)
 * Configured generic work model
 * Configured AIP segments and File Use categories
-* Configured DLP Metadata properties for Descriptive, Rights, Administrative Metadata 
+* Configured object-level DLP Metadata properties for Descriptive, Rights, Administrative Metadata
+* Removed Hyrax Basic Metadata for Works and File Sets 
 
 # 0.1 - Environments Setup (March 2019)
 * Established AWS infrastructure
