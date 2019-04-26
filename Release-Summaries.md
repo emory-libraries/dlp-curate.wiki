@@ -1,7 +1,7 @@
 # 0.2 - Models and Metadata (April 2019)
 * Configured generic work model
-* Configured AIP segments and File Use categories
-* Configured object-level DLP Metadata properties for Descriptive, Rights, Administrative Metadata
+* Configured Emory-defined Archival Information Package (AIP) segments and File Use categories (Primary Content Files, Supplemental Content Files, Supplemental Preservation Files)
+* Configured object-level properties from DLP Metadata Profile for Descriptive, Rights, Administrative Metadata
 * Removed Hyrax Basic Metadata for Works and File Sets 
 
 # 0.1 - Environments Setup (March 2019)
