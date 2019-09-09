@@ -1,3 +1,16 @@
+# 0.3 - Basic Deposit and Editing (Sept 2019)
+* Customized metadata editing form for works: grouping fields into sections; validation for EDTF dates and URIs; controlled vocabulary configuration (local terms, rightsstatement.org values, Creative Commons Licenses, GeoNames, Library of Congress Subject Headings and Name authority, Getty Art & Architecture Thesaurus)
+* Customized FileSet builder form: enables uploading multiple files to FileSets and assigning PCDM use to each
+* Customized Visibility settings
+* Collections metadata customizations
+* Custom Collection Type
+* Preview of populated metadata on view work pages
+* Preview of populated metadata on view Collection pages
+* Deposit to S3 through Fedora
+* Shibboleth authentication and restriction of self-registration for user accounts
+* Display of parent-child relationships on work pages
+* Basic IIIF support and Universal Viewer on work pages
+
 # 0.2 - Models and Metadata (April 2019)
 * Configured generic work model
 * Configured Emory-defined Archival Information Package (AIP) segments and File Use categories (Primary Content Files, Supplemental Content Files, Supplemental Preservation Files)
@@ -18,4 +31,3 @@
 * Ansible scripts
 * Shibboleth integration
 * Administrator permissions group for Hyrax
-
