@@ -1,6 +1,6 @@
 # 0.3 - Basic Deposit and Editing (Sept 2019)
 * Customized metadata editing form for works: grouping fields into sections; validation for EDTF dates and URIs; controlled vocabulary configuration (local terms, rightsstatement.org values, Creative Commons Licenses, GeoNames, Library of Congress Subject Headings and Name authority, Getty Art & Architecture Thesaurus)
-* Customized FileSet builder form: enables uploading multiple files to FileSets and assigning PCDM use to each
+* Customized FileSet builder form: enables uploading multiple files to FileSets and assigning PCDM file use context to each (Master File, Intermediate File, Service File, etc.) 
 * Customized Visibility settings
 * Collections metadata customizations
 * Custom Collection Type
