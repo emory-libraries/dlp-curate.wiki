@@ -3,7 +3,7 @@
 * Customized FileSet builder form: enables uploading multiple files to FileSets and assigning PCDM file use context to each (Master File, Intermediate File, Service File, etc.) 
 * Customized Visibility settings
 * Collections metadata customizations
-* Custom Collection Type
+* Customized Collection Type
 * Preview of populated metadata on view work pages
 * Preview of populated metadata on view Collection pages
 * Deposit to S3 through Fedora
