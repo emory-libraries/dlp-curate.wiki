@@ -1,3 +1,22 @@
+# 0.4 - Migration and Preservation Ingest (Dec 2019)
+* Generation of Preservation Events/audit trail for Works (Validation, Policy Assignment)
+* Generation of Preservation Events/audit trail for FileSets (Characterization, File Submission, Virus Check, Message Digest Calculation)  
+* Preservation Workflow metadata properties for Works
+* Emory-defined Persistent Identifier minting scheme
+* SOLR Cloud implementation
+* Migration of environments to Emory-managed AWS infrastructure
+* Provisioned upload and pre-ingest storage
+* Provisioned production storage with cross-region replication
+* Configured Library-based viewer, depositor, and manager permissions groups for Collections
+* Enabled Virus Scanning (ClamAV, Clamby)
+* Generation of multiple checksum types (MD5, SHA1, SHA256)
+* Extended multiple Hyrax jobs to accommodate Emory FileSets convention
+* Support for creation of complex book objects in UI
+* Generic bulk-importer based on Zizia
+* Langmuir/DAMS pre-processor
+* Assignment of Emory-defined Visibility tiers in Create/Edit work UI
+
+
 # 0.3 - Basic Deposit and Editing (Sept 2019)
 * Migration to Emory-managed AWS@Emory platform
 * Customized metadata editing form for works: grouping fields into sections; validation for EDTF dates and URIs; controlled vocabulary configuration (local terms, rightsstatement.org values, Creative Commons Licenses, GeoNames, Library of Congress Subject Headings and Name authority, Getty Art & Architecture Thesaurus)
