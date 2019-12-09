@@ -10,7 +10,7 @@
 * Configured Library-based viewer, depositor, and manager permissions groups for Collections
 * Enabled Virus Scanning (ClamAV, Clamby)
 * Generation of multiple checksum types (MD5, SHA1, SHA256)
-* Extended multiple Hyrax jobs to accommodate Emory FileSets convention
+* Extended multiple Hyrax jobs to accommodate Emory FileSets convention and Preservation Events generation
 * Support for creation of complex book objects in UI
 * Generic bulk-importer based on Zizia
 * Langmuir/DAMS pre-processor
