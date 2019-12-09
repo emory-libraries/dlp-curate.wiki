@@ -4,7 +4,7 @@
 * Preservation Workflow metadata properties for Works
 * Emory-defined Persistent Identifier minting scheme
 * SOLR Cloud implementation
-* Migration of environments to Emory-managed AWS infrastructure
+* Additional configurations for Emory-managed AWS infrastructure
 * Provisioned upload and pre-ingest storage
 * Provisioned production storage with cross-region replication
 * Configured Library-based viewer, depositor, and manager permissions groups for Collections
