@@ -4,7 +4,7 @@
 * Customized access controls
 * Preferred display logic in thumbnails and IIIF manifest/Universal Viewer
 * Enhanced UI for Preservation Event summaries and FileSet details
-* Custom indexing for Lux (human readable fields)
+* Custom indexing for Lux (human readable fields; facet support)
 * Automation with AWX
 * Backup and restoration
 * Large collection ingest performance (collection sizing and nested indexing; disable SOLRSuggest)
