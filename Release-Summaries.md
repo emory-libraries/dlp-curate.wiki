@@ -10,7 +10,7 @@
 * Large collection ingest performance (collection sizing and nested indexing; disable SOLRSuggest)
 * FileSet ordering fix
 * Bulk-import preservation workflow metadata
-* Bulk-ingest rake tasks (FileSet cleanup, import preservation workflow metadata, S3 binary check)
+* Bulk-ingest rake tasks (FileSet cleanup, S3 binary check)
 * Custom re-indexer for Works, FileSets
 * Enhancements/fixes for uploading Collection banner images, assigning thumbnails
 * Pre-processor for books (merges Alma, CSV data and generates file manifests from Kirtas and LIMB digitization outputs) 
