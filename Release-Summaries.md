@@ -12,7 +12,7 @@
 * Bulk-import preservation workflow metadata
 * Bulk-ingest rake tasks (FileSet cleanup, import preservation workflow metadata, S3 file count check)
 * Custom re-indexer for Works, FileSets
-* Fixes for uploading Collection banner images, assigning thumbnails
+* Enhancements/fixes for uploading Collection banner images, assigning thumbnails
 * Pre-processor for books (merges Alma, CSV data and generates file manifests from Kirtas and LIMB digitization outputs) 
 
 # 0.4 - Migration and Preservation Ingest (Dec 2019)
