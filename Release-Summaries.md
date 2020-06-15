@@ -1,3 +1,20 @@
+# 0.5 - Lux Support and Enhancements (June 2020)
+* Fixity checking (scheduled, on-demand, and associated Preservation Event)
+* Customized IIIF manifest builder and caching; support for additional file downloads
+* Customized access controls
+* Preferred display logic in thumbnails and IIIF manifest/Universal Viewer
+* Enhanced UI for Preservation Event summaries and FileSet details
+* Custom indexing for Lux (human readable fields)
+* Automation with AWX
+* Backup and restoration
+* Large collection ingest performance (collection sizing and nested indexing; disable SOLRSuggest)
+* FileSet ordering fix
+* Bulk-import preservation workflow metadata
+* Bulk-ingest rake tasks (FileSet cleanup, import preservation workflow metadata, S3 file count check)
+* Custom re-indexer for Works, FileSets
+* Fixes for uploading Collection banner images, assigning thumbnails
+* Pre-processor for books (merges Alma, CSV data and generates file manifests from Kirtas and LIMB digitization outputs) 
+
 # 0.4 - Migration and Preservation Ingest (Dec 2019)
 * Generation of Preservation Events/audit trail for Works (Validation, Policy Assignment)
 * Generation of Preservation Events/audit trail for FileSets (Characterization, File Submission, Virus Check, Message Digest Calculation)  
