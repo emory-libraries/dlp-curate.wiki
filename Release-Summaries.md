@@ -1,5 +1,18 @@
+
+# 0.6 [1.0] - Curate Launch and Operations (Oct 2020)
+* Source Collection and Deposit Collection relationships for large collection ingest
+* Infrastructure monitoring and alerting
+* CSV importer enhancements
+* Fixity checking enhancements
+* Upgrade to Hyrax 3 beta 3
+* Curate search and display enhancements
+* View Preservation Workflows and Events in Hyrax UI
+* Restrict deletion activities in Hyrax UI
+* Manifest caching and regeneration enhancements
+* UI for running selected rake tasks
+
 # 0.5 - Lux Support and Enhancements (June 2020)
-* Fixity checking (scheduled, on-demand, and associated Preservation Event)
+* Fixity checking (scheduled, on-demand, and associated Preservation Events)
 * Customized IIIF manifest builder and caching; support for additional file downloads
 * Customized access controls
 * Preferred display logic in thumbnails and IIIF manifest/Universal Viewer
