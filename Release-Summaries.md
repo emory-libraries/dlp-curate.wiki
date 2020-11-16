@@ -4,7 +4,7 @@
 * Infrastructure monitoring and alerting
 * CSV importer enhancements
 * Fixity checking enhancements
-* Upgrade to Hyrax 3 beta 3
+* Upgrade to Hyrax 3 rc1
 * Curate search and display enhancements
 * View Preservation Workflows and Events in Hyrax UI
 * Restrict deletion activities in Hyrax UI
