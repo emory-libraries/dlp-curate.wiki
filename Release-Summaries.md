@@ -10,6 +10,7 @@
 * Restrict deletion activities in Hyrax UI
 * Manifest caching and regeneration enhancements
 * UI for running selected rake tasks
+* On-demand FileSet actions (Regenerate derivatives, Re-characterize)
 
 # 0.5 - Lux Support and Enhancements (June 2020)
 * Fixity checking (scheduled, on-demand, and associated Preservation Events)
